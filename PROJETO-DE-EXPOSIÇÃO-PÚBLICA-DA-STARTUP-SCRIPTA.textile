@@ -1,0 +1,246 @@
+
+
+
+1 MOTIVAÇÃO
+
+Muitas profissões iram diminuir conforme avança a padronização e a automatização das funções laborais que podem ser realizadas por algoritmos inteligentes (machine learning). Esse é um forte motivo para se investir em projetos e produtos que ajudam a orientar os profissionais e os jovens na tomada de decisão em sua escolha profissional, principalmente quando esses projetos e produtos utilizam as novas tecnologias, por exemplo, Chatbots e Machine Learning. O Scripta surge nesse contexto para conectar pesquisadores de universidades públicas e privadas, graduandos e profissionais em geral com empresas e órgãos públicos interessados em educação, inovação e tecnologia, direcionando o conhecimento desses alunos e pesquisadores para a melhoria da vida em sociedade.   
+
+1.	Justificativa
+
+Desde o início da industrialização, está em curso um processo insofreável: a automação de tarefas mecânicas. Cada vez mais as tecnologias estão impactando a vida em sociedade, mudando hábitos de consumo e de oferta. Assim, as tecnologias estão alterando positivamente o maior número de pessoas e, com isso, elas podem ser o instrumento mais acessível e menos custoso financeiramente para facilitar processos de interação entre usuários, sejam os já acostumados a utilizar as redes sociais, sejam os leigos/imigrantes digitais. 
+Partindo dessa premissa, a startup Scripta faz interagir três setores da sociedade: a Educação, a Tecnologia e a Inovação. A Educação é entendida como um motor de qualquer sociedade, porque o conhecimento não é estático, nem acumulativo, ele é vivo, dinâmico, adaptativo e interativo. Desse modo, compreende-se o conhecimento como sem limites, porque ele é ilimitado. O ser humano aprende sempre, em qualquer lugar. Contudo, é nas instituições de ensino que o conhecimento é sistematizado, organizado e estruturado.  Dentre as instituições de ensino existentes, as do Ensino Superior são as que possuem o grau mais intenso e frequente de organização do conhecimento. Por isso, o interesse da Scripta é por esse setor da Educação e não outro.
+
+E ao lado da educação, uma área de meu interesse privilegiado: a política cultural. Essa é uma expressão sugestiva se entendida adequadamente: política cultural, ou aquilo que é próprio da cidade em termos de cultura (TEIXEIRA COELHO, 2015, p.55).
+
+Esse grau de complexidade, organização e sistematização do saber pode ser até o mais intenso e frequente, mas as Instituições de Ensino Superior (IES) continuam a perpetuar um ciclo de produção, circulação e difusão do conhecimento obsoleto. De acordo com uma pesquisa sobre o tema do empreendedorismo nas universidades brasileira, que contou com a participação de 2.230 alunos e 680 professores de mais de 70 instituições de ensino superior do Brasil, realizada pelo Sebrae em parceria com a Endeavor, embora cerca de 65% dos professores universitários estejam satisfeitos com as iniciativas de empreendedorismo dentro de suas respectivas universidades, a média de satisfação entre alunos é de apenas 36%. Outro dado alarmante é que, embora cerca de um em cada quatro alunos tenha ou queira ter um negócio próprio, o universitário tende a demorar mais para empreender que o brasileiro médio.
+Um dado que justifica e apoia a iniciativa da Scripta é que, segundo a mesma pesquisa, quase 60% dos estudantes universitários que são donos de um negócio têm mentores e essa taxa é superior aos empreendedores em geral (52%, da pesquisa Desafios dos Empreendedores). Em outras palavras, os empreendedores que cursam o ensino superior valorizam mais o apoio do que o empreendedor que nunca cursou uma graduação. Fazendo uma comparação à média brasileira, temos os seguintes resultados: enquanto 54,8% dos alunos universitários acreditam que os mentores ajudam muito, apenas 29% dos empreendedores que nunca ingressaram no ensino superior acreditam nessa orientação/mentoria.
+Os orientadores/mentores são relevantes para esse nicho de mercado até para aqueles que nem iniciaram um negócio, seja ele digital ou físico. De acordo com a mesma pesquisa divulgada pelo Sebrae em parceira com a Endeavor, entre os potenciais empreendedores matriculados nas IES pesquisadas, 66,3% relatam possuir um orientador/mentor mesmo antes de terem começado a empreender. Além disso, 60,1% dos universitários participantes da pesquisa concordam que o orientador/mentor é e/ou foi essencial para despertar o desejo em empreender. Em geral, tanto os universitários que já são quanto os que pensam em ser declaram que concordam que os orientadores/mentores ajudam muito (61,6%). Todos esses são os principais alicerces que apoiam a fundação da Scripta.
+
+1.2  Objetivos
+
+O objetivo principal da Scripta é a criação de uma plataforma inteligente, automática e escalável para unir as grandes ideias dos universitários às necessidades dos setores públicos e privados. 
+
+1.3  Benefícios
+
+Os benefícios da Scripta são diversos e distintos. Dentre eles, destacam-se os seguintes:
+a)	Maior interação entre universitários-empresas:
+Universitários com dificuldade de se inserir no mercado de trabalho e/ou difundir a sua ideia empreendedora no mercador podem inserir seu Trabalho de Conclusão de Curso (TCC), artigo científico, dissertação de mestrado, tese de doutorado, pitch ou outro material técnico-científico no banco de dados da Scripta;
+
+b)	Maior interação entre mentores-universitários:
+Universitários podem encontrar, dentro da plataforma de acesso de membros do Scripta, tutores, mentores, orientadores e outros especialistas que podem ajudá-los a melhorar seus trabalhos acadêmicos (TCC, monografia, tese de mestrado/doutorado) e/ou auxiliá-los a construir com base em suas pesquisas produtor/processos que possam ajudar a melhorar a vida em sociedade, a diminuir a burocracia no governo e/ou aumentar o estímulo a inovação nas empresas – essa parceria é muito comum nos países desenvolvidos da Europa e nos Estados Unidos, por exemplo,  Harvard Angels.      
+
+c)	Avaliação e estimativa de produtos/processos inovadores nas IES brasileiras:
+A partir da plataforma da Scripta, a meio e longo prazo, vai ser possível avaliar e estimar estatisticamente a quantidade de produtos/processos inovadores criados nas IES brasileiras. Com isso, a plataforma pode servir como mais um parâmetro para os Governos Municipal, Estadual e Federal investir em determinados setores carentes ou pouco desenvolvidos.      
+
+d)	Democratização do acesso à informação técnico-científica:
+ Como o acesso à plataforma vai ser gratuito para o usuário, bem como para o cadastro de seus materiais técnico-científicos, a Scripta vai servir como um banco de dados democrático, isto é, todos os usuários podem acessá-la e cadastrar seus trabalhos nela. Eis a fundação de um banco de dados que, não só guarda seu material técnico-científico, mas também incentiva para que ele se torne útil e relevante socialmente – o que, atualmente, não ocorre com os principais bancos de dados usados pelos pesquisadores brasileiros, como a Scielo ou o Banco de Teses e Dissertações da USP.
+
+Esses são apenas os principais benefícios que essa plataforma pode trazer ao mercado nacional. Outros benefícios podem ser acrescidos conforme a rede social digital da plataforma se desenvolva. Por ora, pode-se dizer que, quando ela estiver escalável, os benefícios se potenciarão, naturalmente.
+
+2  OBJETO
+
+2.1  Produtos
+
+O principal produto é uma plataforma que facilite a interação entre universitários, graduados, professores, tutores, mentores, orientadores, pós-graduados, universidades, empresários e gestores públicos em geral. Todos reunidos em uma rede social digital que possibilita a geração de soluções integradas e inteligentes que atendam as demandas dos setores públicos e privados a partir dos materiais técnico-científicos cadastrados no banco de dados da referida plataforma. Com isso, esse produto é meio e catalisador de um processo acolhe as mudanças tecnológicas decorrentes do ecossistema digital e diminui as distâncias físicas e burocráticas entre profissionais e empresas/órgãos públicos. 
+
+2.2  Características do Produto
+
+A plataforma da Scripta é integrada e automatizada, por isso ela utiliza diversos sistemas de informação e dispositivos móveis. Dentre eles, destacam-se os seguintes:
+·	Android;
+·	Unit;
+·	Html;
+·	Java;
+·	CSS;
+·	iOS;
+·	Cloud;
+·	Machine Learning;
+·	Chatbot.  
+Combinando esses diversos sistemas, a plataforma poderá ser acessada a partir de diversos suportes, a saber: smartphones, tablets, wearables e óculos de realidade virtual. Essa estrutura diversificada é um dos diferenciais da plataforma Scripta, porque, dentre as bases de dados de materiais técnico-científicos existentes no Brasil atualmente, ela será a primeira a combinar toda essa gama de sistema tanto no território nacional quanto na América Latina.                                        
+
+3 PARTICIPANTES 
+  
+   3.1  Público
+
+O público-alvo dessa plataforma é a persona que teve algum contato direto com o espaço social do Ensino Superior (seja na modalidade presencial ou a distância) e que deseja difundir o conhecimento produzido dentro desse espaço. Dentro desse escopo, são esperados os seguintes nichos especializados:
+·	alunos de graduação e pós-graduação que necessitam de orientação em sua carreira, seja para produzir seu TCC, dissertação, tese etc., seja para se inserir no mercado de trabalho;
+·	professores que desejam oferecer sua orientação técnico-científica, seja para a produção de textos acadêmicos, seja para o direcionamento da pesquisa rumo ao empreendedorismo;
+·	mentores que desejam divulgar seus trabalhos de coach acadêmico, orientação de carreira e demais serviços;  
+·	universidades privadas e públicas que almejem cadastrar os trabalhos de seus alunos de graduação e pós-graduação para difusão no mercado;
+·	empresariado que necessita das pesquisas das universidades para a tecnologia e a inovação em seus mercados de atuação;
+·	Governos Municipal, Estadual e Federal que, como agente facilitador, incentivem e promovam a plataforma em suas esferas de atuação e que, como agente utilizador, queiram, por exemplo, diminuir a burocracia em seus departamentos e, assim, contratem os serviços e as propostas técnico-científicas dos usuários cadastrados na plataforma. 
+Esses são alguns dos nichos de mercado decorrentes da persona principal evidenciada acima. Ressalva-se que esses nichos podem aumentar ou diminuir conforme a plataforma for se consolidando. Como é previsto em qualquer negócio, é o mercado que escolhe, difunde e perpetua os produtos e os serviços. 
+ 
+     3.2  Equipe
+     
+A equipe é formada por jovens universitários, todos pós-graduados, que estão preocupados em criar soluções que melhorem a vida das pessoas. Os principais membros são os seguintes: 
+·	O Fundador e Diretor Geral ou Chief Executive Officer (CEO) é Orleans Claus dos Santos que, com mais de quinze anos de experiência em Gestão de Projetos de Tecnologia e Sistemas de Informação, está focado em orientar e estruturar a plataforma da Scripta além de acumular o cargo de Diretor financeiro ou Chief Financial Officer (CFO) por ter experiência na área financeira, sendo responsável, assim,  pelas finanças da startup e pelo  controle das metas, objetivos, orçamentos e investimentos da organização;
+·	O Diretor de tecnologia ou Chief Technology Office (CTO) é o Elton Souza, sendo responsável por comandar a área de tecnologia, implementando soluções técnicas para área de Pesquisa e Desenvolvimento;
+·	O doutorando, professor, psicanalista Marcos Costa acumula o cargo de Chief Communications Officier (CCO) e o de Chief Knowledge Ofiicer (CKO) da Scripta, sendo responsável, como CCO, pelas apresentações oficiais da equipe e correção de texto e, como CKO, pela seleção e organização dos conteúdos intelectuais de produtos e processos da Scripta;
+·	O diretor de Marketing ou Chief Marketing Officer (CMO) é Diogo Barbosa, sendo responsável por coordenar e administrar todas as ações de Marketing da companhia.
+Esse é, atualmente, o núcleo da equipe, o qual poderá ser ampliado conforme as parcerias se consolidem e a plataforma adquira mais membros. Em princípio, é uma equipe enxuta e bastante eficiente que dedica trinta horas semanais para estruturar, construir e difundir o projeto da Scripta.
+
+4  CONSIDERAÇÕES FINAIS
+
+4.1  Premissas
+
+Tivemos a ideia de desenvolver esta startup sobre esse tema porque foi pesquisado e evidenciado, segundo notícias recentes, que mais de 60% dos jovens estão estudando (geralmente em graduação) áreas que tem uma forte tendência de serem substituídas pela Inteligência Artificial e que podem desaparecer completamente em 10 a 15 anos. Desse modo, robôs podem e vão substituir seres humanos em diversas profissões, inevitavelmente como já vem ocorrendo desde a primeira revolução industrial. O questionamento que surge diante desse processo é o seguinte: quais são as carreiras mais ameaçadas a curto ou médio prazo? 
+Dois pesquisadores da Universidade de Oxford, no Reino Unido, Carl Frey e Michael Osborne (2013), tentaram responder à pergunta. Para isso, conforme divulga Gasparini (2016), esses cientistas analisaram 702 ocupações e estimaram suas chances de automatização nos próximos 20 anos.  Destaca-se que o estudo considerou as demandas específicas de cada profissão, como, por exemplo, exigência por soluções criativas, interações sociais e negociações - os pontos fracos (por enquanto) das máquinas. 
+Compreendendo esses detalhes da referida pesquisa, salienta-se, por exemplo, que o operador de telemarketing é o profissional mais ameaçado, com 99% de chances de perder seu substituído por máquinas de inteligência artificial. Já o trabalho menos robotizável é o de assistente social na área de drogas e saúde mental, com apenas 0,3% de probabilidade de substituição. Com base nesse mesmo estudo, há previsões de que metade dos empregos da União Europeia esteja sob ameaça da tecnologia. Na China, isso parece já ser uma realidade, conforme informa Gasparini (2016) que sublinha que uma fábrica desse país asiático anunciou, em agosto de 2016, a troca de 90% dos funcionários por robôs. 
+Para José Augusto Figueiredo, presidente da consultoria LHH no Brasil, esse é o caso dos antigos funcionários responsáveis pelo check-in das companhias aéreas – trocados inicialmente por totens eletrônicos e, posteriormente, por aplicativos mobile e web – e dos caixas de banco, que pouco a pouco vão sentindo os efeitos da migração dos clientes para soluções digitais. 
+Para muitos dos entrevistados a respeito do tema, o problema é que os jovens não contam com um bom sistema de educação que os prepare para essa realidade. As pessoas não têm medo de errar, de trocar de emprego e mudar os rumos de sua carreira quantas vezes forem necessárias, mas não há um ecossistema que guie adequadamente o profissional. “As universidades pararam no tempo. A maioria prepara os estudantes para profissões que não existem mais”, acredita Tiago Mattos, fundador da escola de atividades criativas Perestroika. 
+Precisamos frequentar novos treinamentos para nossa maior capacitação com intuito de acrescentar novas implementações em nosso projeto, validando o nosso modelo de negócios e idéias. Estamos aberto para receber feedbacks e se necessário pivotar nosso modelo de negócio.
+Queremos aumentar nosso networking, criando parcerias com professores da Universidade de São Paulo, especialistas em diversas áreas e criar parcerias com governo e empresas.
+Temos parceria com o vereador José Police Neto (PSD), porque o líder da equipe: Orleans Claus dos Santos participou de iniciativas do vereador para melhorar a vida da sociedade paulista (1º Hack In Sampa sobre Prevenção à Corrupção e com o apoio da empresa Horizon Four, Incubadora de Projetos Sociais Cidade Viva e apoio da Câmara Municipal de São Paulo e da Secretaria Municipal de Mobilidade e Transporte na criação de uma plataforma tecnológica que melhorem a vida do Pedestre em SP, usando como base a Lei do Estatuto do Pedestre, utilizando Design Thinking, GPS, Chatbots, Apps e Websites) e ele e sua assessoria de imprensa gostou muito do nosso Pitch/Demo e fomos convidados para realizar uma apresentação no dia 15 de agosto, às 19 horas, no auditório da Associação dos Advogados de São Paulo (AASP) para 400 convidados. O evento tem patrocínio da Fecomércio e Banco Itaú e apoio da IBM e da Controladoria-Geral do Município.                
+
+4.2  Restrições
+Pouco capital inicial para investimento;
+Mercado com  concorrentes mais experientes, mas ainda não consolidados;
+Pouca credibilidade do público nos serviços oferecidos;
+Defesa legal contra o risco de plágio.
+
+4.3  Riscos previstos 
+Publico alvo não utilizarem a plataforma que está sendo desenvolvida;
+Baixa adesão por parte dos acadêmicas e instituições de ensino;
+Precisar de investimento mais pesados nas ferramentas de busca, como Facebook Adds, Google, etc;
+Não conseguir colaboradores bem capacitados no momento de expansão da startup;
+Apesar de não encontramos concorrentes que atendam a todos os requisitos no Brasil, podem existir concorrentes internacionais que não estamos avaliando neste momento.    
+
+4.4  Custos  
+Por enquanto o custo está na mensalidade da hospedagem do site por R$28,90 que está incluso Largura de banda ilimitada, 10GB de armazenamento, Domínio grátis por 1 ano e Suporte Premium.
+Até este momento a equipe que está trabalhando sem ter rendimentos financeiros.
+Pretendemos captar investimentos externos para pagar o salário da equipe e investir no crescimento da Startup.
+
+4.4  Cronograma de execução
+
+
+
+
+
+
+
+
+Estamos trabalhando a 8 meses e nossa dedicação são 30 horas semanais.       
+Estamos com o MVP (Produto Mínimo Viável) para ser testado e receber criticas construtivas para modificações caso seja necessário, estamos criando funcionalidades interativas e incrementalmente conforme o uso dos nossos públicos alvos (personas). 
+Objetivo é implantar uma nova funcionalidade do sistemas a cada 30 dias, seguindo a metodologia de projeto ágil - Scrum, junto com a ferramenta Trello para gestão e planejamento de projetos de software.
+
+4.5 Cronograma de execução
+
+Tempo
+Atividade	2017	2018
+	1 sem.	2 sem.	1 sem.	2 sem.
+Reuniões internas dos grupos de trabalho				
+Reuniões gerais da companhia				
+Coleta de dados				
+Criação do MVP				
+Captação de recursos				
+Divulgação geral 				
+Estratégias de marketing e venda				
+Participação em feiras e congressos				
+Busca de parcerias e convênios				
+Avaliação geral dos resultados e projeção de metas				
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Legenda
+
+Quadrado não hachurado representa que a atividade não foi executada no período descriminado
+
+Quadrado hachurado representa que a atividade foi executada no período descriminado
+
+
+
+
+
+
+
+
+
+
+
+
+
+5  REFERÊNCIAS
+
+COELHO, T. Com o cérebro na mão: no século que gosta de si mesmo. São Paulo: Itaú Cultural : Iluminuras, 2015.
+FREY, C. B.; OSBORNE, M. A. The future of employment: how susceptible are jobs to computerisation? 17 sep. 2013. Disponível em: < http://www.oxfordmartin.ox.ac.uk/downloads/academic/The_Future_of_Employment.pdf >. Acessado em: 22 ago. 2017.
+GASPARINI, C. 32 profissões ameaçadas por robôs nos próximos 20 anos. Carreira – Você S/A. Exame. 13 set. 2016. Disponível em: <http://exame.abril.com.br/carreira/32-profissoes-ameacadas-por-robos-nos-proximos-20-anos/>. Acessado em: 22 ago. 2017.
+http://www.independent.co.uk/life-style/gadgets-and-tech/news/60-of-students-are-chasing-jobs-that-may-be-rendered-obsolete-by-technology-report-finds-10471244.html, Acesso em 13/01/2017
+
+http://www.independent.co.uk/life-style/gadgets-and-tech/a-third-of-uk-jobs-to-be-replaced-by-robots-and-computers-in-next-20-years-9851119.html, Acesso em 14/01/2017
+
+https://www.esauce.com.br/blog/qual-equipe-necessaria-e-quanto-custa-criar-um-app/, Acesso em 21/02/2017
+
+http://computerworld.com.br/dez-ferramentas-simples-para-desenvolver-apps-moveis-rapidamente, Acesso em 26/03/2017
+
+https://www.deway.com.br/tecnologia-no-desenvolvimento-de-aplicativos-para-iphone-e-android/, Acesso em 26/03/2017
+
+http://blog.quaddro.com.br/como-escolher-a-melhor-tecnologia-para-o-desenvolvimento-de-apps/, Acesso em 26/03/2017
+
+https://pt.wix.com/upgrade/website, Acesso em 28/03/2017
+
+http://www.desenvolvimentoagil.com.br/scrum/, Acesso em 29/03/2017
+
+https://olhardigital.com.br/noticia/voce-sabe-o-que-significam-as-siglas-do-mundo-corporativo/29847, Acesso em 30/03/2017
+
+https://trello.com/, Acesso em 10/04/2017
+
+http://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp, Acesso em 21/05/2017
+
+http://exame.abril.com.br/pme/o-empreendedorismo-a-passos-de-formiga-cresce-nas-universidades/, Acesso em 21/05/2017
+
+https://imasters.com.br/noticia/camara-sediara-o-1o-hack-in-sampa-sobre-prevencao-corrupcao/, Acesso em 05/06/2017
+
+https://cidadeape.org/2017/06/14/confira-na-integra-o-estatuto-do-pedestre-sancionado-por-doria/, Acesso em 17/06/2017
+
+https://www.terra.com.br/noticias/dino/workshop-solution-jam-vai-criar-ferramentas-para-melhorar-a-vida-do-pedestre-em-sao-paulo,2ff054644a5ebd345484cd169d647b1dq82728al.html, Acesso em 20/07/2017
+
+http://docmanagement.com.br/07/17/2017/internet-things-blockchain-inteligencia-e-comunicacao-para-o-presente-e-o-futuro/?utm_campaign=newsletter_18072017&utm_medium=email&utm_source=RD+Station, Acesso em 01/08/2017
+
+http://www.jureremagazine.com.br/single-post/2017/07/31/O-FUTURO-DAS-PROFISS%C3%95ES, Acesso em 05/08/2017
+
+https://pt.linkedin.com/pulse/final-do-hack-sampa-e-pitch-dos-projetos-solution-jamtdc-terron, Acesso em 11/08/2017
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
